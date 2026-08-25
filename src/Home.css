@@ -234,7 +234,7 @@
     .hero-img {
       position: absolute;
       inset: 0;
-      background: url('body1 img.png') center right/cover no-repeat
+      background: url('body1.png') center right/cover no-repeat
     }
 
     .hero-fade {
