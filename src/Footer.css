@@ -1,0 +1,178 @@
+footer {
+      background: var(--navy-deep);
+      color: #C4D5EE;
+      padding: 64px 0 0
+    }
+
+    .f-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+      gap: 36px
+    }
+
+    footer img {
+      height: 44px;
+      margin-bottom: 16px
+    }
+
+    footer p {
+      color: #fff;
+      /* font-size: .78rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      margin-bottom: 16px */
+    }
+
+    footer h4 {
+      color: #fff;
+      font-size: .78rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      margin-bottom: 16px
+    }
+
+    footer a {
+      color: #C4D5EE;
+      font-size: .92rem;
+      display: block;
+      padding: 4px 0
+    }
+
+    footer a:hover {
+      color: #fff
+    }
+
+    footer p {
+      font-size: .92rem
+    }
+
+    .f-bottom {
+      border-top: 1px solid rgba(255, 255, 255, .14);
+      margin-top: 48px;
+      padding: 20px 0;
+      font-size: .84rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap
+    }
+
+    .f-bottom a {
+      display: inline
+    }
+
+    .sticky {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 70;
+      background: #fff;
+      border-top: 1px solid var(--line);
+      padding: 10px;
+      gap: 8px
+    }
+
+    .sticky .btn {
+      flex: 1;
+      padding: 12px 6px;
+      font-size: .9rem
+    }
+
+    @media(max-width:1024px) {
+      .why {
+        grid-template-columns: 1fr
+      }
+
+      .why-copy {
+        padding: 60px 24px
+      }
+
+      .rail,
+      nav {
+        display: none
+      }
+
+      .burger {
+        display: grid;
+        place-items: center
+      }
+
+      .cards3,
+      .about-grid,
+      .specs,
+      .blog-cards,
+      .areas {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .trust {
+        grid-template-columns: 1fr 1fr 1fr;
+        margin-top: 48px
+      }
+
+      .trust div {
+        border-bottom: 1px solid rgba(6, 42, 94, .1);
+        padding: 14px 16px
+      }
+
+      .ind-row {
+        grid-template-columns: repeat(4, 1fr)
+      }
+
+      .ind {
+        border-bottom: 1px solid rgba(6, 42, 94, .1)
+      }
+
+      .oem-box,
+      .f-grid {
+        grid-template-columns: 1fr
+      }
+
+      .sticky {
+        display: flex
+      }
+
+      body {
+        padding-bottom: 68px
+      }
+    }
+
+    @media(max-width:640px) {
+      .hero-inner {
+        padding-top: 54px
+      }
+
+      .hero-fade {
+        background: linear-gradient(180deg, rgba(242, 247, 253, .93) 0%, rgba(242, 247, 253, .8) 50%, rgba(242, 247, 253, .97) 100%)
+      }
+
+      .cards3,
+      .about-grid,
+      .specs,
+      .areas,
+      .blog-cards,
+      .trust {
+        grid-template-columns: 1fr
+      }
+
+      .ind-row {
+        grid-template-columns: 1fr 1fr
+      }
+
+      section {
+        padding: 54px 0
+      }
+
+      .hero-cta .btn {
+        flex: 1
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      * {
+        transition: none !important;
+        scroll-behavior: auto
+      }
+    }
